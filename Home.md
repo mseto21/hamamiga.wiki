@@ -1,4 +1,4 @@
-# Git Workflow
+## Git Workflow
 1. Add all changed files: <br>
 `git add <file names>`
 
